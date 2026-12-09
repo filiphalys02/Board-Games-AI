@@ -1,8 +1,3 @@
-// ============================================================
-//  Add a new game = add one object to this list. That's it.
-//  color / accent: card theme colours (any CSS colour)
-//  icon: hex | tile | azul | mill | dice  (see ICONS in index.html)
-// ============================================================
 const GAMES = [
   {
     title: "Take It Easy",
